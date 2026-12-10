@@ -12,7 +12,7 @@ import { scrollToHash } from "./SmoothScroll";
 export const SPECS = [
   { id: "top", file: "hero", title: "shows Madhan's name" },
   { id: "about", file: "about", title: "loads the profile" },
-  { id: "experience", file: "experience", title: "lists 3 companies" },
+  { id: "experience", file: "experience", title: "lists 4 companies" },
   { id: "frameworks", file: "frameworks", title: "4 frameworks built" },
   { id: "capabilities", file: "skills", title: "every tool runs live" },
   { id: "work", file: "work", title: "projects open" },

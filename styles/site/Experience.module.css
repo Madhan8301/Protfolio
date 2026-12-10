@@ -495,6 +495,74 @@
   background: rgba(var(--accent-rgb), 0.06);
 }
 
+/* AI agents (Rappit) */
+.agents {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.agent {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: linear-gradient(160deg, rgba(var(--tint), 0.1), rgba(10, 12, 16, 0.55) 60%);
+  transition: border-color 0.3s, transform 0.35s var(--ease);
+}
+.agent:hover {
+  transform: translateY(-4px);
+  border-color: rgba(var(--tint), 0.55);
+}
+.agentTag {
+  align-self: flex-start;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgb(var(--tint));
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(var(--tint), 0.14);
+}
+.agentName {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--text);
+}
+.agentText {
+  color: var(--text-2);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+/* Placeholder for a job with no contributions yet */
+.pending {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  border: 1px dashed var(--line-2);
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+.pending b {
+  color: var(--text);
+  font-weight: 600;
+}
+.pendingDot {
+  flex: 0 0 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgb(var(--tint));
+  animation: pulse 2s infinite;
+}
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1000px) {
   /* minmax(0, …) stops the scrolling timeline strip from widening the column past the screen */
@@ -550,7 +618,8 @@
     height: 58px;
     border-radius: 16px;
   }
-  .highlights {
+  .highlights,
+  .agents {
     grid-template-columns: 1fr;
   }
   .metrics {

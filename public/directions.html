@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Portfolio Directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap"
+/>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; background: #0d0d0d; color: #fff; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; text-decoration: none; }
+
+  /* ---------- Preview chrome (not part of the designs) ---------- */
+  .intro { max-width: 980px; margin: 0 auto; padding: 72px 32px 56px; text-align: center; }
+  .intro h1 { font: 600 clamp(28px, 4vw, 44px)/1.1 "Inter Tight", sans-serif; letter-spacing: -0.03em; }
+  .intro p { margin-top: 16px; color: #a3a3a3; font-size: 17px; line-height: 1.6; }
+  .intro .pick { display: flex; justify-content: center; gap: 10px; margin-top: 28px; flex-wrap: wrap; }
+  .intro .pick a { padding: 12px 18px; border-radius: 999px; border: 1px solid #2c2c2c; color: #e5e5e5; font-size: 14px; }
+  .intro .pick a:hover { border-color: #d2ff3c; color: #d2ff3c; }
+  .banner { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 32px; background: #0d0d0d; border-top: 1px solid #222; }
+  .banner b { font: 600 15px "Inter Tight", sans-serif; letter-spacing: -0.01em; }
+  .banner b i { font-style: normal; display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 12px; border-radius: 50%; background: #d2ff3c; color: #0d0d0d; font-size: 13px; }
+  .banner span { color: #8f8f8f; font-size: 14px; }
+  .jump { position: fixed; bottom: 18px; left: 50%; translate: -50% 0; z-index: 50; display: flex; gap: 4px; padding: 5px; border-radius: 999px; background: rgba(13, 13, 13, 0.92); border: 1px solid #2a2a2a; box-shadow: 0 12px 40px rgba(0, 0, 0, 0.35); }
+  .jump a { font: 500 13px/1 Inter, sans-serif; color: #cfcfcf; padding: 11px 16px; border-radius: 999px; }
+  .jump a:hover { background: #262626; color: #fff; }
+
+  /* =====================================================================
+     A — PAPER: light, editorial, calm
+     ===================================================================== */
+  .a { --bg: #f3f1ec; --ink: #121212; --ink2: #5b5953; --line: #d8d3c8; --accent: #0d8a59; background: var(--bg); color: var(--ink); font-family: "Inter Tight", Inter, sans-serif; }
+  .a .wrap { max-width: 1280px; margin: 0 auto; padding: 0 44px; }
+  .a nav { display: flex; align-items: center; justify-content: space-between; height: 84px; }
+  .a .brand { font-weight: 600; font-size: 18px; letter-spacing: -0.02em; }
+  .a .brand span { color: var(--ink2); font-weight: 500; }
+  .a .links { display: flex; gap: 32px; font-size: 15px; color: var(--ink2); }
+  .a .pill { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 22px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 500; font-size: 15px; }
+  .a .hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 64px; align-items: end; padding: 40px 0 52px; }
+  .a .status { display: inline-flex; align-items: center; gap: 10px; padding: 8px 15px 8px 12px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-size: 14px; color: var(--ink2); margin-bottom: 36px; }
+  .a .status i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+  .a .status img { height: 14px; }
+  .a h1 { font-weight: 700; font-size: clamp(84px, 10.4vw, 160px); line-height: 0.86; letter-spacing: -0.055em; }
+  .a h1 em { display: block; font-family: "Instrument Serif", serif; font-style: italic; font-weight: 400; letter-spacing: -0.02em; color: var(--accent); }
+  .a .tagline { font-size: clamp(24px, 2.2vw, 31px); font-weight: 500; letter-spacing: -0.025em; margin-top: 34px; }
+  .a .tagline em { font-family: "Instrument Serif", serif; font-weight: 400; font-size: 1.14em; letter-spacing: -0.01em; color: var(--accent); }
+  .a .lead { font-family: Inter, sans-serif; font-size: 17px; line-height: 1.65; color: var(--ink2); max-width: 520px; margin-top: 16px; }
+  .a .ctas { display: flex; align-items: center; gap: 28px; margin-top: 34px; }
+  .a .textlink { font-weight: 500; font-size: 16px; border-bottom: 1.5px solid var(--ink); padding-bottom: 3px; }
+  .a .photo { position: relative; }
+  .a .photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 26%; border-radius: 28px; }
+  .a .sticker { position: absolute; left: -34px; bottom: 34px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 16px 20px; box-shadow: 0 24px 50px -24px rgba(0, 0, 0, 0.3); }
+  .a .sticker b { display: block; font-size: 32px; font-weight: 600; letter-spacing: -0.04em; }
+  .a .sticker span { font-family: Inter, sans-serif; font-size: 13px; color: var(--ink2); }
+  .a .cap { display: flex; justify-content: space-between; margin-top: 14px; font: 500 11.5px "JetBrains Mono", monospace; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink2); }
+  .a .stats { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); }
+  .a .stats div { padding: 26px 24px 30px; border-right: 1px solid var(--line); }
+  .a .stats div:first-child { padding-left: 0; }
+  .a .stats div:last-child { border-right: 0; }
+  .a .stats b { display: block; font-size: 46px; font-weight: 600; letter-spacing: -0.045em; line-height: 1.05; }
+  .a .stats span { font-family: Inter, sans-serif; font-size: 14px; color: var(--ink2); }
+  .a .peek { padding: 96px 0 110px; }
+  .a .label { font: 500 12px "JetBrains Mono", monospace; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink2); }
+  .a h2 { font-size: clamp(44px, 5vw, 72px); font-weight: 600; letter-spacing: -0.045em; line-height: 1; margin-top: 14px; }
+  .a h2 em { font-family: "Instrument Serif", serif; font-weight: 400; font-style: italic; color: var(--accent); }
+  .a .jobs { margin-top: 46px; border-top: 1px solid var(--line); }
+  .a .job { display: grid; grid-template-columns: 64px minmax(0, 1.1fr) minmax(0, 1.4fr) auto; gap: 28px; align-items: center; padding: 28px 0; border-bottom: 1px solid var(--line); }
+  .a .job .logo { width: 56px; height: 56px; border-radius: 14px; background: #fff; border: 1px solid var(--line); display: grid; place-items: center; padding: 9px; }
+  .a .job h3 { font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+  .a .job .meta { font-family: Inter, sans-serif; font-size: 14px; color: var(--ink2); margin-top: 4px; }
+  .a .job .sum { font-family: Inter, sans-serif; font-size: 15.5px; line-height: 1.6; color: var(--ink2); }
+  .a .chips { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; max-width: 260px; }
+  .a .chips span { padding: 6px 11px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-size: 13px; font-weight: 500; white-space: nowrap; }
+  .a .chips span.hi { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+  /* =====================================================================
+     B — GRAPHITE: dark, calm, product-grade
+     ===================================================================== */
+  .b { --bg: #0a0a0b; --panel: #111113; --line: #232328; --text: #f2f2f3; --text2: #a1a1aa; --text3: #6c6c74; --accent: #3ddc97; background: var(--bg); color: var(--text); font-family: Geist, Inter, sans-serif; }
+  .b .wrap { max-width: 1180px; margin: 0 auto; padding: 0 40px; }
+  .b nav { display: flex; align-items: center; justify-content: space-between; height: 76px; border-bottom: 1px solid var(--line); }
+  .b .brand { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 16px; }
+  .b .brand i { font-style: normal; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; background: var(--text); color: var(--bg); font-size: 13px; font-weight: 700; letter-spacing: -0.02em; }
+  .b .links { display: flex; gap: 30px; font-size: 14.5px; color: var(--text2); }
+  .b .btn { display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 18px; border-radius: 10px; font-weight: 600; font-size: 14.5px; background: var(--text); color: var(--bg); }
+  .b .btn.ghost { background: var(--panel); color: var(--text); border: 1px solid var(--line); }
+  .b .hero { text-align: center; padding: 80px 0 0; }
+  .b .avatar { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; object-position: 50% 30%; margin: 0 auto; border: 1px solid var(--line); box-shadow: 0 0 0 6px var(--panel); }
+  .b .chip { display: inline-flex; align-items: center; gap: 10px; margin-top: 26px; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--panel); font-size: 13.5px; color: var(--text2); }
+  .b .chip i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); }
+  .b .chip img { height: 13px; filter: brightness(0) invert(1); opacity: 0.85; }
+  .b h1 { font-weight: 700; font-size: clamp(72px, 9vw, 132px); line-height: 0.95; letter-spacing: -0.055em; margin-top: 22px; }
+  .b h1 b { color: var(--accent); }
+  .b .sub { font-size: clamp(19px, 1.7vw, 23px); color: var(--text2); margin: 22px auto 0; max-width: 640px; line-height: 1.5; letter-spacing: -0.01em; }
+  .b .ctas { display: flex; justify-content: center; gap: 12px; margin-top: 34px; }
+  .b .term { max-width: 800px; margin: 64px auto 0; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); text-align: left; font: 14px/1.7 "Geist Mono", "JetBrains Mono", monospace; overflow: hidden; box-shadow: 0 50px 140px -50px rgba(61, 220, 151, 0.28); }
+  .b .term .bar { display: flex; align-items: center; gap: 8px; padding: 12px 16px; border-bottom: 1px solid var(--line); color: var(--text3); font-size: 12.5px; }
+  .b .term .bar i { width: 11px; height: 11px; border-radius: 50%; background: #3a3a40; }
+  .b .term .bar span { margin-left: auto; }
+  .b .term .body { padding: 20px 24px 22px; color: var(--text2); }
+  .b .term .ok { color: var(--accent); }
+  .b .term .row { display: flex; justify-content: space-between; }
+  .b .term .row em { font-style: normal; color: var(--text3); }
+  .b .term .cmd { color: var(--text); }
+  .b .term .sum { margin-top: 10px; padding-top: 12px; border-top: 1px dashed var(--line); color: var(--accent); }
+  .b .stats { display: grid; grid-template-columns: repeat(4, 1fr); margin: 72px 0 0; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); }
+  .b .stats div { padding: 26px 26px 28px; border-right: 1px solid var(--line); }
+  .b .stats div:last-child { border-right: 0; }
+  .b .stats b { display: block; font-size: 40px; font-weight: 600; letter-spacing: -0.045em; }
+  .b .stats span { font-size: 14px; color: var(--text2); }
+  .b .peek { padding: 110px 0 120px; }
+  .b .label { font: 500 12.5px "Geist Mono", monospace; color: var(--accent); letter-spacing: 0.02em; }
+  .b h2 { font-size: clamp(40px, 4.6vw, 64px); font-weight: 600; letter-spacing: -0.045em; line-height: 1.02; margin-top: 12px; }
+  .b h2 span { color: var(--text3); }
+  .b .cards { display: grid; grid-template-columns: 1.3fr 1fr; gap: 16px; margin-top: 44px; }
+  .b .card { border: 1px solid var(--line); border-radius: 18px; background: var(--panel); padding: 28px; }
+  .b .card .top { display: flex; align-items: center; gap: 16px; }
+  .b .card .logo { width: 52px; height: 52px; border-radius: 13px; background: #fff; display: grid; place-items: center; padding: 8px; }
+  .b .card h3 { font-size: 20px; font-weight: 600; letter-spacing: -0.02em; }
+  .b .card .meta { font-size: 13.5px; color: var(--text2); margin-top: 3px; }
+  .b .card .now { margin-left: auto; font: 500 11.5px "Geist Mono", monospace; color: var(--accent); border: 1px solid rgba(61, 220, 151, 0.35); background: rgba(61, 220, 151, 0.08); padding: 4px 10px; border-radius: 999px; }
+  .b .card p { color: var(--text2); font-size: 15.5px; line-height: 1.6; margin-top: 18px; }
+  .b .metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 22px; }
+  .b .metrics div { border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .b .metrics b { display: block; font-size: 24px; letter-spacing: -0.03em; }
+  .b .metrics span { font-size: 12.5px; color: var(--text2); }
+
+  /* =====================================================================
+     C — POSTER: bold type, one colour, confident
+     ===================================================================== */
+  .c { --bg: #d2ff3c; --ink: #0b0b0b; --ink2: #3b4a00; background: var(--bg); color: var(--ink); font-family: "Inter Tight", Inter, sans-serif; }
+  .c nav { display: flex; align-items: center; justify-content: space-between; height: 80px; padding: 0 40px; font-weight: 600; font-size: 15px; }
+  .c nav .links { display: flex; gap: 30px; }
+  .c nav .links a { border-bottom: 1.5px solid transparent; }
+  .c nav .links a:hover { border-color: var(--ink); }
+  .c .stage { position: relative; padding: 8px 2.4vw 0; }
+  .c .giant { font-weight: 800; font-size: 19.6vw; line-height: 0.79; letter-spacing: -0.065em; text-transform: uppercase; white-space: nowrap; }
+  .c .giant.r { text-align: left; }
+  /* Leaves the right-hand lane free for the photo. */
+  .c .row { display: flex; align-items: center; gap: 40px; padding: 26px calc(5vw + min(19vw, 280px) + 28px) 30px 0.6vw; }
+  .c .role { flex: 1; font-size: clamp(22px, 2.1vw, 30px); font-weight: 600; letter-spacing: -0.03em; max-width: 480px; line-height: 1.2; }
+  .c .role span { display: block; font-weight: 500; font-size: 0.62em; letter-spacing: -0.01em; margin-top: 10px; color: var(--ink2); line-height: 1.55; font-family: Inter, sans-serif; }
+  .c .meta { display: flex; gap: 40px; }
+  .c .meta div b { display: block; font-size: 40px; font-weight: 700; letter-spacing: -0.05em; line-height: 1; }
+  .c .meta div span { font-size: 13px; font-weight: 500; color: var(--ink2); }
+  .c .photo { position: absolute; right: 5vw; top: 16.4vw; width: min(19vw, 280px); rotate: 4deg; border-radius: 22px; overflow: hidden; border: 6px solid var(--ink); box-shadow: 14px 18px 0 var(--ink); }
+  .c .photo img { aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 26%; }
+  .c .photo figcaption { position: absolute; left: 12px; bottom: 12px; padding: 7px 12px; border-radius: 999px; background: var(--ink); color: var(--bg); font: 500 11.5px "JetBrains Mono", monospace; letter-spacing: 0.05em; text-transform: uppercase; }
+  .c .circle { flex: none; display: grid; place-items: center; width: 150px; height: 150px; border-radius: 50%; background: var(--ink); color: var(--bg); font-weight: 600; font-size: 17px; text-align: center; line-height: 1.2; }
+  .c .peek { background: var(--ink); color: #f4f4f0; padding: 100px 40px 120px; }
+  .c .peek .label { font: 500 12px "JetBrains Mono", monospace; letter-spacing: 0.1em; text-transform: uppercase; color: var(--bg); }
+  .c .peek h2 { font-size: clamp(52px, 7vw, 108px); font-weight: 800; letter-spacing: -0.06em; line-height: 0.9; text-transform: uppercase; margin-top: 16px; }
+  .c .peek h2 em { font-style: normal; color: var(--bg); }
+  .c .peek .jobs { margin-top: 50px; border-top: 1px solid #2c2c2c; }
+  .c .peek .job { display: grid; grid-template-columns: 90px minmax(0, 1fr) minmax(0, 1.2fr) auto; gap: 28px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid #2c2c2c; }
+  .c .peek .yr { font: 500 13px "JetBrains Mono", monospace; color: #9a9a92; }
+  .c .peek h3 { font-size: 26px; font-weight: 700; letter-spacing: -0.03em; }
+  .c .peek h3 span { display: block; font-size: 15px; font-weight: 500; color: #9a9a92; letter-spacing: 0; margin-top: 4px; }
+  .c .peek p { color: #c9c9c2; font-size: 15.5px; line-height: 1.6; font-family: Inter, sans-serif; }
+  .c .peek .big { font-size: 36px; font-weight: 800; letter-spacing: -0.05em; color: var(--bg); white-space: nowrap; }
+  .c .peek .big small { display: block; font-size: 12px; font-weight: 500; color: #9a9a92; letter-spacing: 0; }
+
+  @media (max-width: 900px) {
+    .a .hero, .b .cards { grid-template-columns: 1fr; }
+    .a .links, .b .links, .c nav .links { display: none; }
+    .a .stats, .b .stats { grid-template-columns: repeat(2, 1fr); }
+    .a .job, .c .peek .job { grid-template-columns: 1fr; }
+    .a .chips { justify-content: flex-start; }
+    .c .photo { position: relative; right: auto; top: auto; width: 70%; margin: 20px auto; }
+    .c .row { flex-direction: column; align-items: flex-start; padding-right: 0.6vw; }
+  }
+</style>
+</head>
+<body>
+  <header class="intro">
+    <h1>Three directions for your new portfolio</h1>
+    <p>
+      Static previews of the first screen and one content section, with your real content. Pick the one that feels most like you, and
+      I'll build the full site in that style — keeping your Hello intro and the camera move, with calm, subtle motion only.
+    </p>
+    <div class="pick"><a href="#a">A · Paper</a><a href="#b">B · Graphite</a><a href="#c">C · Poster</a></div>
+  </header>
+
+  <!-- ============================== A ============================== -->
+  <div class="banner" id="a"><b><i>A</i>Paper</b><span>Light and editorial · warm off-white, black type, one green accent</span></div>
+  <section class="a">
+    <div class="wrap">
+      <nav>
+        <span class="brand">Madhan Kumar <span>— QA Automation</span></span>
+        <span class="links"><a href="#a">Work</a><a href="#a">Experience</a><a href="#a">About</a><a href="#a">Contact</a></span>
+        <a class="pill" href="#a">Résumé ↗</a>
+      </nav>
+      <div class="hero">
+        <div>
+          <span class="status"><i></i>Automation Test Engineer at <img src="/assets/rappit.svg" alt="Rappit" /></span>
+          <h1>Madhan<em>Kumar</em></h1>
+          <p class="tagline">I make releases <em>boringly reliable.</em></p>
+          <p class="lead">
+            4+ years designing scalable test frameworks for web and mobile. Currently building keyword-driven Playwright MCP suites for
+            No-Code / Low-Code platforms at Rappit.
+          </p>
+          <div class="ctas"><a class="pill" href="#a">View résumé ↗</a><a class="textlink" href="#a">Get in touch →</a></div>
+        </div>
+        <div class="photo">
+          <img src="/assets/portfolio_image.jpeg" alt="Madhan Kumar" />
+          <div class="sticker"><b>6,000+</b><span>test cases automated for one feature</span></div>
+          <div class="cap"><span>Coimbatore, India</span><span>Rappit · KGiSL · Cognizant</span></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div><b>4+</b><span>Years automating quality</span></div>
+        <div><b>6,000+</b><span>Test cases automated</span></div>
+        <div><b>95%</b><span>Test coverage sustained</span></div>
+        <div><b>40%</b><span>Shorter test cycles</span></div>
+      </div>
+      <div class="peek">
+        <p class="label">02 — Experience</p>
+        <h2>Where I've <em>worked.</em></h2>
+        <div class="jobs">
+          <div class="job">
+            <span class="logo"><img src="/assets/rappit.svg" alt="" /></span>
+            <div><h3>Automation Test Engineer</h3><p class="meta">Rappit · May 2025 — Present</p></div>
+            <p class="sum">Automating complex No-Code / Low-Code platform workflows with a keyword-driven Playwright MCP framework I designed.</p>
+            <div class="chips"><span class="hi">6,000+ tests</span><span>−50% manual</span><span>−40% cycle</span></div>
+          </div>
+          <div class="job">
+            <span class="logo"><img src="/assets/kgisl.png" alt="" /></span>
+            <div><h3>Automation Test Engineer</h3><p class="meta">KGiSL Technologies · Dec 2022 — May 2025</p></div>
+            <p class="sum">Built and scaled Selenium, Playwright and WebDriverIO frameworks — including the Alliance Life Insurance suite.</p>
+            <div class="chips"><span>95% coverage</span><span>−50% regression</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== B ============================== -->
+  <div class="banner" id="b"><b><i>B</i>Graphite</b><span>Dark but calm · solid charcoal, crisp type, mint used sparingly</span></div>
+  <section class="b">
+    <div class="wrap">
+      <nav>
+        <span class="brand"><i>MK</i>Madhan Kumar</span>
+        <span class="links"><a href="#b">Work</a><a href="#b">Experience</a><a href="#b">About</a><a href="#b">Contact</a></span>
+        <a class="btn ghost" href="#b">Résumé ↗</a>
+      </nav>
+      <div class="hero">
+        <img class="avatar" src="/assets/portfolio_image.jpeg" alt="Madhan Kumar" />
+        <span class="chip"><i></i>Automation Test Engineer at <img src="/assets/rappit.svg" alt="Rappit" /></span>
+        <h1>Madhan Kumar<b>.</b></h1>
+        <p class="sub">I make releases boringly reliable — 4+ years building test frameworks for web and mobile, now at Rappit.</p>
+        <div class="ctas"><a class="btn" href="#b">Get in touch</a><a class="btn ghost" href="#b">View résumé ↗</a></div>
+        <div class="term">
+          <div class="bar"><i></i><i></i><i></i><span>madhan.spec.ts</span></div>
+          <div class="body">
+            <p class="cmd">$ npx playwright test madhan.spec.ts</p>
+            <p>Running 6,000 tests in parallel</p>
+            <p class="row"><span><span class="ok">✓</span> 4+ years of test automation</span><em>1.2s</em></p>
+            <p class="row"><span><span class="ok">✓</span> Playwright · Selenium · Appium</span><em>0.8s</em></p>
+            <p class="row"><span><span class="ok">✓</span> Keyword &amp; data-driven frameworks</span><em>0.9s</em></p>
+            <p class="row"><span><span class="ok">✓</span> Shipping quality @ Rappit</span><em>0.3s</em></p>
+            <p class="sum">6,000 passed (2.8s) · 0 flaky · ready to ship</p>
+          </div>
+        </div>
+      </div>
+      <div class="stats">
+        <div><b>4+</b><span>Years automating quality</span></div>
+        <div><b>6,000+</b><span>Test cases automated</span></div>
+        <div><b>95%</b><span>Test coverage sustained</span></div>
+        <div><b>40%</b><span>Shorter test cycles</span></div>
+      </div>
+      <div class="peek">
+        <p class="label">02 / experience</p>
+        <h2>Where I've worked. <span>Three teams, one goal: predictable releases.</span></h2>
+        <div class="cards">
+          <div class="card">
+            <div class="top">
+              <span class="logo"><img src="/assets/rappit.svg" alt="" /></span>
+              <div><h3>Automation Test Engineer</h3><p class="meta">Rappit · May 2025 — Present</p></div>
+              <span class="now">Current</span>
+            </div>
+            <p>Automating complex No-Code / Low-Code platform workflows with a keyword-driven Playwright MCP framework I designed.</p>
+            <div class="metrics">
+              <div><b>6,000+</b><span>test cases</span></div>
+              <div><b>−50%</b><span>manual validation</span></div>
+              <div><b>−40%</b><span>regression time</span></div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="top">
+              <span class="logo"><img src="/assets/kgisl.png" alt="" /></span>
+              <div><h3>Automation Test Engineer</h3><p class="meta">KGiSL · Dec 2022 — May 2025</p></div>
+            </div>
+            <p>Built and scaled Selenium, Playwright and WebDriverIO frameworks — including the Alliance Life Insurance suite at 95% coverage.</p>
+            <div class="metrics">
+              <div><b>95%</b><span>coverage</span></div>
+              <div><b>−50%</b><span>regression</span></div>
+              <div><b>2024</b><span>Champion Award</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== C ============================== -->
+  <div class="banner" id="c"><b><i>C</i>Poster</b><span>Bold and typographic · one bright colour, huge name, high contrast</span></div>
+  <section class="c">
+    <nav>
+      <span>Madhan Kumar ©2026</span>
+      <span class="links"><a href="#c">Work</a><a href="#c">Experience</a><a href="#c">About</a><a href="#c">Contact</a></span>
+      <a href="#c">Résumé ↗</a>
+    </nav>
+    <div class="stage">
+      <p class="giant">Madhan</p>
+      <p class="giant r">Kumar</p>
+      <figure class="photo">
+        <img src="/assets/portfolio_image.jpeg" alt="Madhan Kumar" />
+        <figcaption>QA · Rappit</figcaption>
+      </figure>
+      <div class="row">
+        <p class="role">
+          Automation Test Engineer who makes releases boringly reliable.
+          <span>4+ years of Playwright, Selenium and Appium frameworks — now building keyword-driven Playwright MCP suites at Rappit.</span>
+        </p>
+        <div class="meta">
+          <div><b>6,000+</b><span>test cases automated</span></div>
+          <div><b>95%</b><span>coverage sustained</span></div>
+        </div>
+        <a class="circle" href="#c">Get in<br />touch</a>
+      </div>
+    </div>
+    <div class="peek">
+      <p class="label">02 — Experience</p>
+      <h2>Where I've <em>worked.</em></h2>
+      <div class="jobs">
+        <div class="job">
+          <span class="yr">2025 — NOW</span>
+          <h3>Rappit<span>Automation Test Engineer</span></h3>
+          <p>Automating complex No-Code / Low-Code platform workflows with a keyword-driven Playwright MCP framework I designed.</p>
+          <span class="big">6,000+<small>test cases, one feature</small></span>
+        </div>
+        <div class="job">
+          <span class="yr">2022 — 2025</span>
+          <h3>KGiSL Technologies<span>Automation Test Engineer</span></h3>
+          <p>Built and scaled Selenium, Playwright and WebDriverIO frameworks — including the Alliance Life Insurance suite.</p>
+          <span class="big">95%<small>coverage sustained</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="jump" aria-label="Jump to a direction"><a href="#a">A · Paper</a><a href="#b">B · Graphite</a><a href="#c">C · Poster</a></nav>
+</body>
+</html>

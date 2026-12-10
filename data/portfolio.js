@@ -14,12 +14,13 @@ export const profile = {
   github: "https://github.com/Madhan8301/",
   tagline: ["I break software", { text: "on purpose", em: true }, "— so your users never do."],
   intro:
-    "Automation Engineer with 4+ years designing scalable test frameworks for web and mobile. Currently building keyword-driven Playwright MCP suites for No-Code / Low-Code platforms at Rappit.",
+    "Automation Engineer with 4+ years designing scalable test frameworks for web and mobile. Just joined Responsive — before that, I built keyword-driven Playwright MCP suites and AI agents for No-Code / Low-Code platforms at Rappit.",
   about: {
     lead: "I'm Madhan — an automation engineer who turns slow, fragile, manual regression into fast pipelines that teams actually trust.",
     body: [
       "Over the last 4+ years I've designed Keyword-Driven, Data-Driven and BDD frameworks across Selenium, Playwright, Appium and WebDriverIO, and wired them into Jenkins so every build gets the same scrutiny.",
-      "At Rappit I build Playwright MCP automation for complex No-Code / Low-Code workflows, where test cases run straight from Excel or Google Sheets — no code changes needed.",
+      "At Rappit I built Playwright MCP automation for complex No-Code / Low-Code workflows, where test cases run straight from Excel or Google Sheets — and AI agents that build apps, run UI and API tests, and deploy to the cloud or a local machine.",
+      "Now I'm at Responsive, bringing the same obsession with predictable releases to a new team.",
     ],
   },
   heroStack: ["Playwright", "Selenium", "Appium", "Java", "JavaScript", "Python"],
@@ -34,14 +35,42 @@ export const stats = [
 
 export const experience = [
   {
+    company: "Responsive",
+    role: "Automation Test Engineer",
+    period: "Dec 2026 — Present",
+    current: true,
+    logo: "/assets/responsive-icon.png",
+    // Icon + white wordmark, for dark backgrounds (the Hero "… at" line). Cut from responsive.jpg.
+    wordmark: "/assets/responsive-wordmark.png",
+    url: "https://www.responsive.io",
+    tint: "103, 178, 58",
+    summary: "Day one. New team, new product — what I'm building here lands soon.",
+    // No highlights or stack yet: the card shows a "day one" placeholder until they're added.
+    highlights: [],
+    stack: [],
+  },
+  {
     company: "Rappit",
     role: "Automation Test Engineer",
-    period: "May 2025 — Present",
-    current: true,
+    period: "May 2025 — Dec 2026",
     logo: "/assets/rappit.svg",
     url: "https://rappit.io",
     tint: "26, 115, 232",
-    summary: "Automating complex No-Code / Low-Code platform workflows with a keyword-driven Playwright MCP framework I designed.",
+    summary:
+      "Automated complex No-Code / Low-Code platform workflows with a keyword-driven Playwright MCP framework I designed — and built AI agents that build, test and deploy apps on the platform.",
+    // AI agents I built — shown as their own block on the card.
+    agents: [
+      { name: "App Builder", text: "Builds Rappit apps in Design Studio from plain-English requirements." },
+      {
+        name: "UI Tester",
+        text: "Runs manual test cases from Excel / CSV as parallel, headless browser automation — self-healing locators, results filled back in, HTML report.",
+      },
+      {
+        name: "Cloud & Local Deploy",
+        text: "Builds a generated app — or a whole microservice suite — from its repo URL and deploys it to Cloud Run or a local machine, verified end to end.",
+      },
+      { name: "API Tester", text: "Tests a generated app's REST APIs end to end and reports pass / fail with evidence." },
+    ],
     metrics: [
       { value: "6000+", label: "test cases for one feature" },
       { value: "50%", label: "less manual validation effort" },
@@ -49,6 +78,7 @@ export const experience = [
       { value: "35%", label: "lower maintenance effort" },
     ],
     highlights: [
+      "Built AI agents for app building, UI testing, API testing and cloud & local deployment.",
       "Designed a Keyword-Driven framework with Playwright, JavaScript and MCP — 40% more scalable.",
       "Playwright MCP handles complex UI interactions, dynamic locators and app-state management.",
       "Test cases run from Excel and Google Sheets with zero code changes.",
@@ -58,7 +88,7 @@ export const experience = [
       "Logging, screenshots, video and custom reports made failure analysis 25% faster.",
       "Parallel regression strategy that cut the overall test cycle by 40%.",
     ],
-    stack: ["Playwright", "Playwright MCP", "JavaScript", "TypeScript", "Xray", "Excel / Google Sheets"],
+    stack: ["Playwright", "Playwright MCP", "JavaScript", "TypeScript", "AI Agents", "Docker", "Cloud Run", "Xray", "Excel / Google Sheets"],
   },
   {
     company: "KGiSL Technologies",
@@ -208,7 +238,7 @@ export const frameworks = [
     name: "Keyword-Driven Playwright MCP Framework",
     short: "Playwright MCP",
     org: "Rappit",
-    period: "2025 — Present",
+    period: "2025 — 2026",
     type: "Keyword-driven",
     summary:
       "A spreadsheet-driven framework for complex No-Code / Low-Code platform workflows. Test cases live in Excel or Google Sheets as keywords, and Playwright MCP executes them — so new coverage needs zero code changes.",
@@ -340,7 +370,8 @@ export const milestones = [
   { year: "2022", title: "Published research paper", text: "“Gesture Virtual Mouse Using AI” — GIS Science Journal." },
   { year: "2023", title: "ISTQB Foundation", text: "Completed the full Foundation Level training." },
   { year: "2024", title: "Champion Award", text: "KGiSL — for building a new automation framework." },
-  { year: "2025", title: "Joined Rappit", text: "Building Playwright MCP automation for No-Code / Low-Code.", current: true },
+  { year: "2025", title: "Joined Rappit", text: "Playwright MCP automation and AI agents for No-Code / Low-Code." },
+  { year: "2026", title: "Joined Responsive", text: "Day one — new team, same obsession: predictable releases.", current: true },
 ];
 
 export const award = {
