@@ -222,7 +222,7 @@ export default function Hero({ ready }) {
             <motion.div {...anim(0)} className={s.status}>
               <span className={s.pulse} />
               {profile.role} at
-              <img src={current.logo} alt={current.company} />
+              <img src={current.wordmark || current.logo} alt={current.company} />
             </motion.div>
 
             <HeroName ready={ready} x1={x1} x2={x2} />

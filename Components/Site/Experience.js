@@ -140,8 +140,10 @@ function Timeline({ active, durations }) {
 function JobCard({ job, index, total, durationText }) {
   const [open, setOpen] = useState(false);
   const tilt = useTilt(2.2);
-  const extra = job.highlights.length - VISIBLE;
-  const shown = open ? job.highlights : job.highlights.slice(0, VISIBLE);
+  const highlights = job.highlights || [];
+  const stack = job.stack || [];
+  const extra = highlights.length - VISIBLE;
+  const shown = open ? highlights : highlights.slice(0, VISIBLE);
 
   return (
     <motion.article
@@ -209,6 +211,36 @@ function JobCard({ job, index, total, durationText }) {
         </div>
       )}
 
+      {job.agents && (
+        <div className={s.agentsWrap}>
+          <p className={s.subhead}>AI agents I built</p>
+          <ul className={s.agents}>
+            {job.agents.map((a, i) => (
+              <motion.li
+                key={a.name}
+                className={s.agent}
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.7, delay: 0.15 + i * 0.1, ease }}
+              >
+                <span className={s.agentTag}>agent</span>
+                <b className={s.agentName}>{a.name}</b>
+                <span className={s.agentText}>{a.text}</span>
+              </motion.li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      {highlights.length === 0 ? (
+        <div className={s.pending}>
+          <span className={s.pendingDot} aria-hidden="true" />
+          <span>
+            <b>Day one</b> — contributions loading…
+          </span>
+        </div>
+      ) : (
       <div className={s.body}>
         <p className={s.subhead}>Key contributions</p>
         <ul className={s.highlights}>
@@ -240,11 +272,13 @@ function JobCard({ job, index, total, durationText }) {
           </button>
         )}
       </div>
+      )}
 
+      {stack.length > 0 && (
       <footer className={s.foot}>
         <p className={s.subhead}>Tech stack</p>
         <div className={s.stack}>
-          {job.stack.map((t) => (
+          {stack.map((t) => (
             <span key={t} className={s.tool}>
               {LOGOS[t] && <img src={`/assets/logos/${LOGOS[t]}.svg`} alt="" />}
               {t}
@@ -252,6 +286,7 @@ function JobCard({ job, index, total, durationText }) {
           ))}
         </div>
       </footer>
+      )}
     </motion.article>
   );
 }
@@ -266,7 +301,7 @@ export default function Experience() {
         index="02"
         label="Experience"
         title={["Where I've", { text: "worked.", em: true }]}
-        intro="From building both sides of the stack to designing the frameworks that test them — three teams, one obsession: predictable releases."
+        intro="From building both sides of the stack to designing the frameworks that test them — four teams, one obsession: predictable releases."
       />
       <div className={s.layout}>
         <Timeline active={active} durations={durations} />

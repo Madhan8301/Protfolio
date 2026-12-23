@@ -24,30 +24,37 @@ function Portrait() {
   const shown = useInView(ref, { once: true, amount: 0.3 });
   return (
     <div ref={ref} className={s.photoWrap}>
-    <motion.figure
-      className={`${ui.fx} ${s.photo}`}
-      style={tilt.style}
-      {...tilt.handlers}
-      initial={{ clipPath: "inset(100% 0% 0% 0% round 22px)" }}
-      animate={shown ? { clipPath: "inset(0% 0% 0% 0% round 22px)", transitionEnd: { clipPath: "none" } } : undefined}
-      transition={{ duration: 1.3, ease }}
-    >
-      <span className={s.photoInner}>
-        <motion.img
-          src={PHOTO}
-          alt={`Portrait of ${profile.name}`}
-          width={1254}
-          height={1254}
-          initial={{ scale: 1.25 }}
-          animate={{ scale: shown ? 1 : 1.25 }}
-          transition={{ duration: 1.8, ease }}
-        />
-      </span>
-      <span className={s.photoShade} aria-hidden="true" />
-      <figcaption className={s.photoTag}>
-        <span className={s.pulse} /> {profile.location}
-      </figcaption>
-    </motion.figure>
+      <motion.figure
+        className={`${ui.fx} ${s.photo}`}
+        style={tilt.style}
+        {...tilt.handlers}
+        initial={{ clipPath: "inset(100% 0% 0% 0% round 22px)" }}
+        animate={
+          shown
+            ? {
+                clipPath: "inset(0% 0% 0% 0% round 22px)",
+                transitionEnd: { clipPath: "none" },
+              }
+            : undefined
+        }
+        transition={{ duration: 1.3, ease }}
+      >
+        <span className={s.photoInner}>
+          <motion.img
+            src={PHOTO}
+            alt={`Portrait of ${profile.name}`}
+            width={1254}
+            height={1254}
+            initial={{ scale: 1.25 }}
+            animate={{ scale: shown ? 1 : 1.25 }}
+            transition={{ duration: 1.8, ease }}
+          />
+        </span>
+        <span className={s.photoShade} aria-hidden="true" />
+        <figcaption className={s.photoTag}>
+          <span className={s.pulse} /> {profile.location}
+        </figcaption>
+      </motion.figure>
     </div>
   );
 }
@@ -55,11 +62,12 @@ function Portrait() {
 export default function About() {
   const tilt = useTilt(6);
   return (
-    <section
-      id="about"
-      className={s.about}
-    >
-      <SectionHeader index="01" label="About" title={["Quality is a", { text: "feature.", em: true }]} />
+    <section id="about" className={s.about}>
+      <SectionHeader
+        index="01"
+        label="About"
+        title={["Quality is a", { text: "feature.", em: true }]}
+      />
 
       <div className={s.grid}>
         <aside className={s.side}>
