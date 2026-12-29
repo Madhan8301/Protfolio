@@ -73,7 +73,7 @@ export default function Home() {
         <meta property="og:title" content={`${profile.name} — ${profile.role}`} />
         <meta property="og:description" content={description} />
         <meta name="twitter:card" content="summary" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" />
       </Head>
 
       <SmoothScroll />
